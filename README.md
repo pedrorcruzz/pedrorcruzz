@@ -11,7 +11,7 @@
 
 
 
-  **`Software Engineer | Full Stack`**
+  **`Software Engineer | AI Engineer | Context Engineer`**
   
 
 
