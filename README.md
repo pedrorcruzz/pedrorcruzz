@@ -17,8 +17,17 @@
 
 ```go
 var pedrorcruzz = Developer{
-	Roles: []string{"Ai Engineer", "AI Agents Specialist"},
-	Education: []string{"Graduated in Information Systems", "Postgraduate studies in Data Science and Artificial Intelligence"},
+	Roles: []string{
+		"Ai Engineer",
+		"AI Agents Specialist",
+	},
+	Education: struct {
+		Graduation  string
+		Postgraduate string
+	}{
+		Graduation:  "Graduated in Information Systems",
+		Postgraduate: "Postgraduate studies in Data Science and Artificial Intelligence",
+	},
 	Contact: "You can reach me at phrosa.dev@gmail.com",
 }
 ```
