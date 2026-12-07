@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Pedro Rosa's GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 35, Total Commits  : 3522, Total PRs: 551, Total Issues: 2, Contributed to (last year): 13</desc>
+        <desc id="descId">Total Stars Earned: 35, Total Commits  : 3525, Total PRs: 551, Total Issues: 2, Contributed to (last year): 13</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 97.4546412292449;
+        stroke-dashoffset: 97.44706669011316;
       }
     }
   
